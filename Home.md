@@ -12,7 +12,7 @@ On the rare occasions when large amounts of new content are required to move to 
 
 For updated content, images and media created and used for local development will need to be replaced. After importing content into the Staging site, be sure to repair any broken image or media links.
 
-##Settings Changes
+## Settings Changes
 Tracking down settings changes is probably the most difficult part of new builds. Later on, settings tend to change rarely, so they are not as much of a pain to manage. But at first we change settings a lot to create the site, and those settings must be translated from local dev environments into the sites.
 
 Be sure to check in each individual plugin. For example, individual sliders must be exported and updated by hand, and settings for things like static homepages are often missed on setting up a new site deployment. 
